@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苏晨拔罗卜_苏晨拔罗卜的田野日常_苏晨拔罗卜秋收记录</title>
+<meta name="description" content="苏晨拔罗卜官方页面，记录苏晨拔罗卜的田野日常、秋收手记与节气食单，分享拔萝卜的乡土乐趣与田间生活。">
+<meta name="keywords" content="苏晨拔罗卜,苏晨拔罗卜的田野日常,苏晨拔罗卜秋收记录">
+<meta name="theme-color" content="#2f5d50">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.suchenbaluobo.example/">
+<style>
+:root{
+  --brand:#2f5d50;
+  --brand-2:#4e8c74;
+  --brand-soft:#e6f0eb;
+  --accent:#c8763a;
+  --ink:#1d2b28;
+  --muted:#5c6b67;
+  --line:#d5e0dc;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(29,43,40,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(244,248,246,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--brand);letter-spacing:.06em;display:flex;align-items:center;gap:.45rem}
+.logo::before{content:"";width:.72em;height:.72em;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg)}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink);transition:background .25s,color .25s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#2f5d50 0%,#3f7b66 45%,#5a9c80 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:radial-gradient(120% 100% at 50% 100%,rgba(255,255,255,.18),transparent 70%)}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero-text p{color:#e8f2ee;max-width:34em}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.4rem;font-weight:600;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);background:#b4642c}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brand)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);color:var(--brand);border-radius:12px;padding:.55rem .9rem;font-size:.86rem;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.8rem .9rem}
+.stat strong{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.2}
+.stat span{font-size:.82rem;color:#dcece5}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted)}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;margin-bottom:.3rem;display:block}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(29,43,40,.13);border-color:var(--brand-2)}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.6rem}
+.meta{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.06em}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;color:var(--muted);transition:all .2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;min-width:min(38vw,220px);font-family:inherit;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(78,140,116,.18)}
+.empty-tip{display:none;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:1.2rem;text-align:center}
+.empty-tip.show{display:block}
+
+/* note list */
+.entry{display:grid;grid-template-columns:170px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-bottom:1.2rem;transition:transform .25s,box-shadow .25s}
+.entry:hover{transform:translateX(6px);box-shadow:0 14px 30px rgba(29,43,40,.12)}
+.entry img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.entry-body{padding:1.1rem 1.2rem 1.2rem}
+.entry-body h3{margin-bottom:.35rem}
+.entry-body p{font-size:.94rem;color:var(--muted);margin-bottom:.8rem}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .78rem;font-size:.83rem;color:var(--muted);cursor:pointer;transition:all .2s;font-family:inherit}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.liked{background:#fdece2;border-color:#e3a077;color:#b1541a}
+.pill.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.share-tip{font-size:.8rem;color:var(--brand);opacity:0;transition:opacity .3s;pointer-events:none}
+.share-tip.show{opacity:1}
+
+/* quote / process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:.7rem;right:1rem;font-size:1.9rem;font-weight:800;color:var(--brand-soft);letter-spacing:.04em}
+.step h3{font-size:1.02rem;color:var(--brand)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q span.icon{color:var(--brand);transition:transform .25s;font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* footer */
+.site-footer{background:#20342f;color:#cfe0d9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid p{font-size:.9rem;color:#a9c2b8}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.footer-grid li{margin-bottom:.45rem}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa9a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(29,43,40,.28);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#20342f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{display:none;flex-direction:column;gap:.2rem;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.8rem 1.1rem 1.1rem;box-shadow:0 12px 24px rgba(29,43,40,.10)}
+  .nav-links.open{display:flex}
+  .nav-bar{position:relative}
+  .grid-3,.grid-2,.process{grid-template-columns:1fr}
+  .entry{grid-template-columns:1fr}
+  .entry img{height:180px}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box input{min-width:0;flex:1}
+  .toolbar{align-items:stretch;flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">苏晨拔罗卜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story" class="nav-link">田野故事</a></li>
+        <li><a href="#works" class="nav-link">秋收手记</a></li>
+        <li><a href="#process" class="nav-link">拔萝卜流程</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">田野日常 · 节气记录</span>
+        <h1>苏晨拔罗卜：把一片秋田的耐心，拔成一首歌</h1>
+        <p>苏晨拔罗卜记录的是一片北方旱地萝卜从霜降前到立冬的完整生长刻度。从起垄、间苗到弯腰握叶，每一次苏晨拔罗卜都留下手感和时辰的注脚。这里没有夸张的剧场，只有泥土的气味、叶脉的纹路，和一根根被稳稳拔起的白萝卜。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看秋收手记</a>
+          <a href="#story" class="btn btn-ghost">读田野故事</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>1,860+</strong><span>记录在册的拔萝卜次数</span></div>
+          <div class="stat"><strong>5 个</strong><span>节气节点持续追踪</span></div>
+          <div class="stat"><strong>96%</strong><span>完整率与回弹手感达标</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=900&q=80" alt="苏晨拔罗卜在清晨的田间双手握住萝卜叶准备拔起" loading="eager">
+        <figcaption class="hero-badge">苏晨拔罗卜·霜降后第三日</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">田野故事</span>
+        <h2>苏晨拔罗卜，从一句乡谚开始</h2>
+        <p>老人们说，霜降过后萝卜才真正卸下火气。苏晨拔罗卜把这句话当作时间表，也当作方法：不急，等叶色转深、露水变凉，再弯下腰去。以下三段记录，来自不同地力与不同节气下的苏晨拔罗卜现场。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="meta">霜降 · 清晨五点</span>
+          <h3>叶色转深的那一天</h3>
+          <p>露水比上周更凉，萝卜叶子由青转成墨绿，叶脉里的糖分开始向下沉。苏晨拔罗卜选择这个时辰下地，是因为土壤尚带夜里的湿气，握着叶子往外一提，根须带着完整的泥壳，脆响贴着地面传开。</p>
+        </article>
+        <article class="card">
+          <span class="meta">立冬 · 午前九点</span>
+          <h3>握住叶柄的力度</h3>
+          <p>苏晨拔罗卜讲究先左右轻晃两下，让土粒松散，再顺势向上。用力过猛会扯断须根，萝卜的甜味会在断口处漏掉一半。手感像拉一根绷紧的麻绳，到了临界点，土松开，萝卜便自己浮出来。</p>
+        </article>
+        <article class="card">
+          <span class="meta">小雪 · 傍晚</span>
+          <h3>垄沟里的余温</h3>
+          <p>傍晚的垄沟还留着白天阳光的余温。苏晨拔罗卜收工前会把最后几行留在地里，用土轻轻埋住萝卜根部，让它们再贪一夜地气。第二天清晨，那一排萝卜的脆度总能高出一点，像是被土地悄悄调过味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#eef5f2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">秋收手记</span>
+        <h2>按节气与状态筛选苏晨拔罗卜记录</h2>
+        <p>下方的每一条都是一次完整的苏晨拔罗卜现场记录，可按节气筛选，也可直接输入关键词查找。卡片上的“点赞”与“收藏”会即时生效，方便你标记想回看的那几天。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="tablist" aria-label="按节气筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="shuangjiang" role="tab" aria-selected="false">霜降</button>
+          <button class="chip" data-filter="lidong" role="tab" aria-selected="false">立冬</button>
+          <button class="chip" data-filter="xiaoxue" role="tab" aria-selected="false">小雪</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索苏晨拔罗卜记录</label>
+          <input type="search" id="searchInput" placeholder="搜索记录关键词，如 手感、须根">
+        </div>
+      </div>
+
+      <div id="entries">
+        <article class="entry" data-tag="shuangjiang">
+          <img src="https://images.unsplash.com/photo-1598511726623-d2e9996f4743?auto=format&fit=crop&w=500&q=80" alt="霜降清晨苏晨拔罗卜时手部握住萝卜叶片，泥土湿润" loading="lazy">
+          <div class="entry-body">
+            <span class="meta">霜降 · 记录 001</span>
+            <h3>第一垄的脆响</h3>
+            <p>清晨五点，垄面还结着薄薄的水膜。苏晨拔罗卜在第一条垄上试了三根，叶柄脆而韧，须根完整，泥土落地的声音闷而沉，这是水分恰到好处的信号。</p>
+            <div class="entry-actions">
+              <button class="pill like-btn" data-count="24">赞 <b>24</b></button>
+              <button class="pill save-btn">收藏</button>
+              <button class="pill copy-btn" data-url="https://www.suchenbaluobo.example/#works">复制链接</button>
+              <span class="share-tip">已复制链接，可分享给朋友</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="shuangjiang">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80" alt="霜降田间一排白萝卜，苏晨拔罗卜记录整齐的田垄" loading="lazy">
+          <div class="entry-body">
+            <span class="meta">霜降 · 记录 002</span>
+            <h3>叶色深浅的对照</h3>
+            <p>同一垄里，叶色偏深的苏晨拔罗卜手感更沉，拔出后根肩浑圆；叶色偏浅的则略轻。把两种放在筐里对照，能看出土壤肥力在垄间的细微差别。</p>
+            <div class="entry-actions">
+              <button class="pill like-btn" data-count="17">赞 <b>17</b></button>
+              <button class="pill save-btn">收藏</button>
+              <button class="pill copy-btn" data-url="https://www.suchenbaluobo.example/#works">复制链接</button>
+              <span class="share-tip">已复制链接，可分享给朋友</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="lidong">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=500&q=80" alt="立冬上午苏晨拔罗卜双手轻晃萝卜根部使泥土松散" loading="lazy">
+          <div class="entry-body">
+            <span class="meta">立冬 · 记录 003</span>
+            <h3>轻晃两下的节奏</h3>
+            <p>立冬的土更紧实，苏晨拔罗卜把动作拆成三段：握叶、轻晃、上提。第二下晃动的幅度略大，刚好让周围的土粒松开，萝卜便会顺着手指的力道自己浮出地面。</p>
+            <div class="entry-actions">
+              <button class="pill like-btn" data-count="31">赞 <b>31</b></button>
+              <button class="pill save-btn">收藏</button>
+              <button class="pill copy-btn" data-url="https://www.suchenbaluobo.example/#works">复制链接</button>
+              <span class="share-tip">已复制链接，可分享给朋友</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="lidong">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" alt="立冬午后装满白萝卜的竹筐，苏晨拔罗卜的收成" loading="lazy">
+          <div class="entry-body">
+            <span class="meta">立冬 · 记录 004</span>
+            <h3>一筐萝卜的分量</h3>
+            <p>午后收成一筐，掂起来比预想的沉。苏晨拔罗卜发现，凡是在土里多待了三天的，水分聚拢，根重明显上升。这一筐被单独记下来，作为来年留种行的参考。</p>
+            <div class="entry-actions">
+              <button class="pill like-btn" data-count="12">赞 <b>12</b></button>
+              <button class="pill save-btn">收藏</button>
+              <button class="pill copy-btn" data-url="https://www.suchenbaluobo.example/#works">复制链接</button>
+              <span class="share-tip">已复制链接，可分享给朋友</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="xiaoxue">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=500&q=80" alt="小雪傍晚苏晨拔罗卜在田垄边用泥土轻埋萝卜根部" loading="lazy">
+          <div class="entry-body">
+            <span class="meta">小雪 · 记录 005</span>
+            <h3>留在地里的最后几行</h3>
+            <p>小雪傍晚气温下降更快，苏晨拔罗卜把最后两行萝卜用松土轻轻覆住根部，只露叶尖。这样处理过的萝卜隔夜之后咬下去更脆，甜味也更集中。</p>
+            <div class="entry-actions">
+              <button class="pill like-btn" data-count="21">赞 <b>21</b></button>
+              <button class="pill save-btn">收藏</button>
+              <button class="pill copy-btn" data-url="https://www.suchenbaluobo.example/#works">复制链接</button>
+              <span class="share-tip">已复制链接，可分享给朋友</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的苏晨拔罗卜记录，换个关键词试试，或点击“全部”查看。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">拔萝卜流程</span>
+        <h2>一次完整的苏晨拔罗卜，分四步完成</h2>
+        <p>苏晨拔罗卜不依赖工具，只依赖手感和对土壤水分的判断。四步之间没有多余动作，每一步都在为下一步松土。</p>
+      </div>
+      <div class="process">
+        <div class="step"><h3>看叶定熟</h3><p>叶色转深、叶片略微下垂，是萝卜停止长叶、开始积糖的标志。</p></div>
+        <div class="step"><h3>握叶定位</h3><p>手指收拢在叶柄与根肩交界处，掌根贴住垄面，避免扯断叶脉。</p></div>
+        <div class="step"><h3>轻晃松土</h3><p>左右各晃一下，让周围土粒松开，再顺着垄势向上提，萝卜自然而出。</p></div>
+        <div class="step"><h3>去泥入筐</h3><p>抖落浮土而保留表层泥壳，放入筐中时根肩朝上，减少磕碰与失水。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef5f2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">常见问答</span>
+        <h2>关于苏晨拔罗卜，你可能想问的</h2>
+        <p>以下问题来自田间来访者与关注者的提问，答案按实际记录整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">苏晨拔罗卜哪个节气手感最好？<span class="icon">+</span></button>
+          <div class="faq-a"><p>霜降后到立冬之间的清晨手感最为稳定。此时土壤含水适中，叶柄韧性充足，拔出时泥土成壳不带泥浆，萝卜的脆度与外形都能保持最佳状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么拔的时候要先左右晃动？<span class="icon">+</span></button>
+          <div class="faq-a"><p>晃动的作用是让须根周围的土粒先松散，减少上提时的阻力，避免根肩被拉裂。苏晨拔罗卜的经验是，晃两下即可，次数太多反而会让须根缠绕土壤带入泥块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">萝卜拔出后叶柄断裂会影响口感吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>叶柄完整、根肩不裂是水分与糖分保存良好的标志。若叶柄扯断，断面处会快速失水，脆度下降，因此苏晨拔罗卜始终强调握叶的位置要贴近根肩。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">联系与关注</span>
+        <h2>想实地看看苏晨拔罗卜，欢迎留言预约</h2>
+        <p>每年霜降到小雪的田间记录可以实地观摩，名额有限，按节气分批开放。留言后我们会在三个工作日内回复。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>田间观摩预约</h3>
+          <p>观摩时段为清晨五点到七点，需提前确认当日地力状态。请穿着便于行走的鞋，自带保温水壶。</p>
+          <p class="meta">开放节气：霜降 · 立冬 · 小雪</p>
+        </div>
+        <div class="card">
+          <h3>内容合作与转载</h3>
+          <p>苏晨拔罗卜的文字与图片均为田间记录，转载需注明来源并保持原意。合作拍摄可单独沟通场地与节气安排。</p>
+          <p class="meta">回复时间：三个工作日内</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>苏晨拔罗卜</h3>
+        <p>记录霜降、立冬、小雪三个节气里的苏晨拔罗卜现场，分享拔萝卜的手法、手感与秋收生活。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">田野故事</a></li>
+          <li><a href="#works">秋收手记</a></li>
+          <li><a href="#process">拔萝卜流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">苏晨拔罗卜</a></li>
+          <li><a href="#works">苏晨拔罗卜的田野日常</a></li>
+          <li><a href="#works">苏晨拔罗卜秋收记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 苏晨拔罗卜 · 田野日常记录</span>
+      <span>内容基于节气与田间观察整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制链接</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "苏晨拔罗卜",
+  "url": "https://www.suchenbaluobo.example/",
+  "description": "苏晨拔罗卜官方页面，记录田野日常与秋收手记，分享拔萝卜的乡土乐趣。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "苏晨拔罗卜",
+    "url": "https://www.suchenbaluobo.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.nav-link');
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+
+  /* 节气筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var entries = document.querySelectorAll('.entry');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(item){
+      var tagOk = currentFilter === 'all' || item.dataset.tag === currentFilter;
+      var text = item.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      btn.querySelector('b').textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url;
+      var tip = btn.parentNode.querySelector('.share-tip');
+      function done(){
+        if(tip){ tip.classList.add('show'); setTimeout(function(){ tip.classList.remove('show'); }, 2000); }
+        showToast('已复制链接');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ done(); });
+      } else {
+        var tmp = document.createElement('textarea');
+        tmp.value = url; document.body.appendChild(tmp); tmp.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(tmp);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动高亮 */
+  var sections = ['story','works','process','faq','contact'];
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(ents){
+      ents.forEach(function(en){
+        if(en.isIntersecting) setActive(en.target.id);
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
